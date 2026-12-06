@@ -1,0 +1,95 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Leu, Chiara": {
+      "orcid": "0000-0002-3524-2195",
+      "affiliations": [
+        {
+          "name": "Université catholique de Louvain"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.7910/DVN/40ZRQR",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1098/rsos.240626",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1098/rsos.240626/v1/decision1",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1098/rsos.240626/v2/decision1",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1098/rsos.240626/v2/response1",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001284",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001284",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Replication Data for: Cue-based modulation of pain stimulus expectation: do ongoing oscillations reflect changes in pain perception? A Registered Report",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "35.73 GB (41 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "Raw EEG recordings from 39 participants performing a cue-based pain expectation task, converted to BIDS from a Harvard Dataverse replication deposit. The study investigates whether ongoing neural oscillations reflect changes in pain perception when pain stimulus expectation is modulated by cues. The data accompany a Registered Report published in Royal Society Open Science.",
+  "methods_description": "EEG was recorded with a Biosemi system at 2048 Hz and stored in BDF format during a cue-based pain expectation task. Files were converted to BIDS without altering signal values, with only header date and patient fields anonymised.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Pain",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010146"
+    },
+    {
+      "term": "pain expectation"
+    },
+    {
+      "term": "neural oscillations"
+    },
+    {
+      "term": "registered report"
+    },
+    {
+      "term": "cue-based modulation"
+    }
+  ],
+  "source_hash": "349a777ee9e2a5eb0b92dd2e9ad86939ce5ca80c6a7e23cab7031fe953602c99"
+}
