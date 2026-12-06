@@ -1,0 +1,38 @@
+# Replication Data for: Cue-based modulation of pain stimulus expectation: do ongoing oscillations reflect changes in pain perception? A Registered Report
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: Replication Data for: Cue-based modulation of pain stimulus expectation: do ongoing oscillations reflect changes in pain perception? A Registered Report. This deposit contains 39 participant(s); 39 EEG recording(s); task(s): cuepainexpectation. Source record: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/40ZRQR.
+Raw data files (EEG and behavioral readouts), EEG pre-processing files as well as R files for statistical analysis of the associated publication "Cue-based modulation of pain stimulus expectation: do ongoing oscillations reflect changes in pain perception? A Registered Report" (published as Registered Report with the Peer-Community in Registered Reports (PCI-RR), accesible on the OSF repository: https://osf.io/9ud7x/).
+
+This BIDS dataset contains 39 recordings (39 BDF) from 39 subject labels, 52.0 h of data in total (measured from the file headers).
+
+
+## Citation and contact
+
+Leu, Chiara. "Replication Data for: Cue-based modulation of pain stimulus expectation: do ongoing oscillations reflect changes in pain perception? A Registered Report". https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/40ZRQR. This deposit is a signal-identical BIDS conversion of that release.
+
+## Source
+Upstream record: Replication Data for: Cue-based modulation of pain stimulus expectation: do ongoing oscillations reflect changes in pain perception? A Registered Report, https://doi.org/10.7910/DVN/40ZRQR (CC0-1.0), retrieved 2026-12-06.
+Associated publication: https://doi.org/10.1098/rsos.240626
+
+## What was converted
+- Every EEG/physiological recording in BDF format found in the upstream record, one BIDS recording per upstream file. Subject, session, task, run and acquisition labels come from a mapping of the upstream recording files written by reading the upstream record, its documentation files and its publication (the basis of each file's labels is quoted in the mapping, which is not part of this deposit).
+- EDF/BDF files are copied unmodified (no filtering, resampling or channel removal); only the header date, patient and recording fields were anonymised.
+- The file names of this upstream record do not carry subject or task labels. Subject, session, task, run and acquisition labels were assigned file by file by reading the upstream record, its documentation files and its publication; 39 subject labels result.
+
+## What was left out
+Files of the upstream record that are not recordings are not part of this deposit: 41 .mat file(s); 8 .tab file(s); 6 .m file(s); 5 .csv file(s); 4 .(no extension) file(s); 2 .rmd file(s); 2 .fig file(s); 2 .xlsx file(s); everything in the 1 upstream archive(s) other than the recording files. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+
+## Conversion
+
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 2048.0 Hz.
+
+## Licence and ethics status (2026-12-06)
+
+- Licence recorded for this deposit: CC0-1.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: The local Research Ethics Committee approved all experimental procedures (Commission d’Ethique Hospitalo-Facultaire Saint-Luc UCLouvain, B403201316436).
+
+## At a glance
+
+- 39 participant(s); 39 EEG recording(s); task(s): cuepainexpectation; device (sidecar): Biosemi; sampling 2048.0 Hz (conversion is signal-identical; details in Conversion above).

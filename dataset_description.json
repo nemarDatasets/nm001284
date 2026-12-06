@@ -1,0 +1,27 @@
+{
+  "Name": "Replication Data for: Cue-based modulation of pain stimulus expectation: do ongoing oscillations reflect changes in pain perception? A Registered Report",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Leu, Chiara"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.7910/DVN/40ZRQR",
+      "URL": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/40ZRQR"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1098/rsos.240626",
+    "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/40ZRQR",
+    "https://doi.org/10.1098/rsos.240626/v1/decision1",
+    "https://doi.org/10.1098/rsos.240626/v2/decision1",
+    "https://doi.org/10.1098/rsos.240626/v2/response1"
+  ],
+  "EthicsApprovals": [
+    "The local Research Ethics Committee approved all experimental procedures (Commission d’Ethique Hospitalo-Facultaire Saint-Luc UCLouvain, B403201316436)."
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

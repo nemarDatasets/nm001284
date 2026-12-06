@@ -1,0 +1,19 @@
+{
+  "TaskName": "Cue-based expectation modulation of pain with sustained periodic thermonociceptive stimulation",
+  "Manufacturer": "Biosemi",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 1024.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 4865.9990234375,
+  "RecordingType": "continuous",
+  "EEGReference": "n/a",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "based on the extended 10/20 system",
+  "EEGChannelCount": 64,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 1,
+  "TaskDescription": "Five blocks of eight 50 s trials of sustained periodic (0.2 Hz) thermonociceptive stimulation (35 C baseline, peaks 44/47/50 C for low/medium/high intensity) of the skin with a TCS II thermal stimulator, each preceded by a visual cue ('low' blue or 'high' red) that was matched or unmatched to the stimulus intensity; participants rated the stimulus on a VAS and answered a yes/no painfulness question (Royal Society Open Science registered report, Methods)."
+}
