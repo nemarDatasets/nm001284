@@ -1,3 +1,10 @@
+1.0.2 2026-12-07
+  - Name and README title now say what the dataset contains (raw 64-channel EEG of 39 participants during cue-based expectation modulation of sustained thermonociceptive stimulation); the source record title, author, DOI and version are kept in the README Source and Citation sections and in HowToAcknowledge.
+  - README rewritten: which source files were converted (39 BDF files of `EEG data - original`) and which were left out (participant code S29's Letswave-only EEG and all other folders), the participant count from the publication (40 recruited) and why this dataset has 39, subject labels, task label, the channel layout and sampling rates, and the NeuralReport summary.
+  - Corrected a README sentence that said the source file names carry no subject labels; the subject labels are the participant numbers of the source file names.
+  - SourceDatasets now pins Dataverse version 3.0 of doi:10.7910/DVN/40ZRQR; ReferencesAndLinks reduced to the publication and the source record. The registered-report OSF link, which is not a source of this dataset, is no longer in the README.
+  - Version in dataset_description.json set to 1.0.2.
+
 1.0.1 2026-12-06
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.

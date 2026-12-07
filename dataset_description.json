@@ -1,5 +1,5 @@
 {
-  "Name": "Replication Data for: Cue-based modulation of pain stimulus expectation: do ongoing oscillations reflect changes in pain perception? A Registered Report",
+  "Name": "Cue-based expectation modulation of pain: raw 64-channel EEG during sustained thermonociceptive stimulation (39 participants)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC0-1.0",
@@ -9,19 +9,17 @@
   "SourceDatasets": [
     {
       "DOI": "10.7910/DVN/40ZRQR",
-      "URL": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/40ZRQR"
+      "URL": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/40ZRQR&version=3.0",
+      "Version": "3.0"
     }
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.1098/rsos.240626",
-    "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/40ZRQR",
-    "https://doi.org/10.1098/rsos.240626/v1/decision1",
-    "https://doi.org/10.1098/rsos.240626/v2/decision1",
-    "https://doi.org/10.1098/rsos.240626/v2/response1"
+    "https://doi.org/10.7910/DVN/40ZRQR"
   ],
   "EthicsApprovals": [
     "The local Research Ethics Committee approved all experimental procedures (Commission d’Ethique Hospitalo-Facultaire Saint-Luc UCLouvain, B403201316436)."
   ],
-  "Version": "1.0.1",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.0.2",
+  "HowToAcknowledge": "Please cite the source record (Leu, 2024, 'Replication Data for: Cue-based modulation of pain stimulus expectation: do ongoing oscillations reflect changes in pain perception? A Registered Report', Harvard Dataverse, doi:10.7910/DVN/40ZRQR, version 3.0) and the publication Leu, Glineur & Liberati (2024), Royal Society Open Science 11(6):240626, doi:10.1098/rsos.240626."
 }

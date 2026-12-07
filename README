@@ -1,38 +1,43 @@
-# Replication Data for: Cue-based modulation of pain stimulus expectation: do ongoing oscillations reflect changes in pain perception? A Registered Report
+# Cue-based expectation modulation of pain: raw 64-channel EEG during sustained thermonociceptive stimulation (39 participants)
 
 ## What this dataset is
 
-BIDS (raw) EEG dataset: Replication Data for: Cue-based modulation of pain stimulus expectation: do ongoing oscillations reflect changes in pain perception? A Registered Report. This deposit contains 39 participant(s); 39 EEG recording(s); task(s): cuepainexpectation. Source record: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/40ZRQR.
-Raw data files (EEG and behavioral readouts), EEG pre-processing files as well as R files for statistical analysis of the associated publication "Cue-based modulation of pain stimulus expectation: do ongoing oscillations reflect changes in pain perception? A Registered Report" (published as Registered Report with the Peer-Community in Registered Reports (PCI-RR), accesible on the OSF repository: https://osf.io/9ud7x/).
-
-This BIDS dataset contains 39 recordings (39 BDF) from 39 subject labels, 52.0 h of data in total (measured from the file headers).
-
-
-## Citation and contact
-
-Leu, Chiara. "Replication Data for: Cue-based modulation of pain stimulus expectation: do ongoing oscillations reflect changes in pain perception? A Registered Report". https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/40ZRQR. This deposit is a signal-identical BIDS conversion of that release.
+Raw scalp EEG (BioSemi, 64 channels, BDF) from 39 healthy adults in a registered-report study of whether ongoing brain oscillations follow cue-induced changes in pain perception. Participants received 50 s trials of sustained periodic (0.2 Hz) thermonociceptive stimulation at low, medium or high intensity, each preceded by a visual cue announcing a low or a high intensity, and rated expected and perceived intensity. One continuous recording per participant (`task-cuepainexpectation`). EEG only: the record's ratings, session files, processed EEG features and analysis scripts are not included. The recordings are raw: no filtering, re-referencing, resampling or epoching was applied.
 
 ## Source
-Upstream record: Replication Data for: Cue-based modulation of pain stimulus expectation: do ongoing oscillations reflect changes in pain perception? A Registered Report, https://doi.org/10.7910/DVN/40ZRQR (CC0-1.0), retrieved 2026-12-06.
-Associated publication: https://doi.org/10.1098/rsos.240626
 
-## What was converted
-- Every EEG/physiological recording in BDF format found in the upstream record, one BIDS recording per upstream file. Subject, session, task, run and acquisition labels come from a mapping of the upstream recording files written by reading the upstream record, its documentation files and its publication (the basis of each file's labels is quoted in the mapping, which is not part of this deposit).
-- EDF/BDF files are copied unmodified (no filtering, resampling or channel removal); only the header date, patient and recording fields were anonymised.
-- The file names of this upstream record do not carry subject or task labels. Subject, session, task, run and acquisition labels were assigned file by file by reading the upstream record, its documentation files and its publication; 39 subject labels result.
+- Source title: Replication Data for: Cue-based modulation of pain stimulus expectation: do ongoing oscillations reflect changes in pain perception? A Registered Report
+- Source record: Leu, Chiara (2024). Harvard Dataverse, version 3.0 (released 2024-03-26; versions 1.0 and 2.0 were not used), https://doi.org/10.7910/DVN/40ZRQR , https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/40ZRQR&version=3.0
+- Licence of the source record: CC0 1.0 (public domain dedication). This dataset is distributed under the same licence (`CC0-1.0`).
+- Publication: Leu, C., Glineur, E., & Liberati, G. (2024). Cue-based modulation of pain stimulus expectation: do ongoing oscillations reflect changes in pain perception? A registered report. Royal Society Open Science, 11(6), 240626. https://doi.org/10.1098/rsos.240626 . Its Methods and Data accessibility sections state that all anonymized raw datasets are in Harvard Dataverse at 10.7910/DVN/40ZRQR. The record's description says the study was published as a Registered Report with the Peer Community in Registered Reports (PCI-RR); that registration is not a source of this dataset.
 
-## What was left out
-Files of the upstream record that are not recordings are not part of this deposit: 41 .mat file(s); 8 .tab file(s); 6 .m file(s); 5 .csv file(s); 4 .(no extension) file(s); 2 .rmd file(s); 2 .fig file(s); 2 .xlsx file(s); everything in the 1 upstream archive(s) other than the recording files. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+## What was converted and what was left out
 
-## Conversion
+- Converted: the 39 BDF files in the record's folder `EEG data - original` (participant codes S1 to S40 without S29), one BIDS recording per file. One of them is named `S25 - first 4 trials not saved.bdf` in the source; its recording is converted as deposited.
+- Left out from `EEG data - original`: the EEG of participant code S29, which the record holds only as a Letswave dataset (`ds S29 left.lw6` and `ds S29 left.mat`), not as a BDF file. It was not converted.
+- Left out from the other folders: `EEG data - processed` (4 tables of extracted frequency-of-interest peaks), `Letswave pre-processing` (pipelines and notes), `MATLAB` (experiment script, cue figures, a zip archive), `MATLAB session file` (40 per-participant session files with randomisation and ratings), `Ratings` (9 rating tables), `Statistical Analysis` (R Markdown files and a Letswave pipeline) and the record's README. They remain available in the source record.
+- The BDF signal data were not modified. The BDF header's start date and the patient and recording identification fields were anonymised.
 
-Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 2048.0 Hz.
+## Participants and recordings
 
-## Licence and ethics status (2026-12-06)
+- Participant count: the publication states that 40 healthy participants were recruited. The record holds a BDF recording for 39 of the 40 participant codes; participant code S29's EEG is only in Letswave format (see above). This dataset therefore has 39 participants.
+- Subject labels are the participant numbers of the source file names, zero-padded (`sub-01` to `sub-40`, without `sub-29`). `participants.tsv` lists the labels only; no demographic data were added.
+- Recordings: 39 continuous recordings, one per participant, 52.01 h in total, measured from the file headers (64 to 100 minutes each).
+- Task label `cuepainexpectation`: the cue-based expectation modulation paradigm described in the publication (five blocks of 50 s stimulation trials with matched or unmatched low/high cues, followed by intensity ratings).
+- Events: no `events.tsv` files were written. Trigger codes are in the BDF `Status` channel; the record does not document the code values.
 
-- Licence recorded for this deposit: CC0-1.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: The local Research Ethics Committee approved all experimental procedures (Commission d’Ethique Hospitalo-Facultaire Saint-Luc UCLouvain, B403201316436).
+## Channels and sampling rate
 
-## At a glance
+Each recording has 65 channels: 64 scalp EEG electrodes (10-10 system, as described in the publication) and the trigger channel `Status`. 38 recordings are sampled at 1024 Hz and one (`sub-01`) at 2048 Hz, as recorded.
 
-- 39 participant(s); 39 EEG recording(s); task(s): cuepainexpectation; device (sidecar): Biosemi; sampling 2048.0 Hz (conversion is signal-identical; details in Conversion above).
+## Other content
+
+- `derivatives/neuralreport/`: an automated signal-quality summary (HTML report and JSON summary) computed by NEMAR from the converted recordings. It is not part of the source record.
+
+## Ethics
+
+`EthicsApprovals` quotes the publication (section 2.1, Participants, and its Ethics statement): "The local Research Ethics Committee approved all experimental procedures (Commission d’Ethique Hospitalo-Facultaire Saint-Luc UCLouvain, B403201316436)."
+
+## Citation
+
+Please cite the source record (Leu, 2024, Harvard Dataverse, https://doi.org/10.7910/DVN/40ZRQR , version 3.0) and the publication (Leu, Glineur & Liberati, 2024, https://doi.org/10.1098/rsos.240626).
