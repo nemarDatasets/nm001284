@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Cue-based expectation modulation of pain: raw 64-channel EEG during sustained thermonociceptive stimulation (39 participants)",
+  "description": "Raw 64-channel BioSemi EEG recorded from 39 healthy adults during sustained periodic (0.2 Hz) thermonociceptive stimulation. Each 50 s trial was preceded by a visual cue announcing low or high intensity, and participants rated expected and perceived pain intensity. The data come from a registered report testing whether ongoing brain oscillations follow cue-induced changes in pain perception.",
+  "methods_description": "Continuous BDF recordings were acquired with a BioSemi system (64 scalp electrodes in the 10-10 system plus a Status trigger channel) at 1024 Hz (2048 Hz for one participant). Participants completed five blocks of 50 s stimulation trials at low, medium or high intensity, with matched or unmatched low/high cues, followed by intensity ratings. The data are raw, with no filtering, re-referencing, resampling or epoching.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Leu, Chiara": {
       "orcid": "0000-0002-3524-2195",
@@ -11,6 +16,28 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Pain",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010146"
+    },
+    {
+      "term": "expectation"
+    },
+    {
+      "term": "thermonociceptive stimulation"
+    },
+    {
+      "term": "neural oscillations"
+    },
+    {
+      "term": "registered report"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.7910/DVN/40ZRQR",
@@ -23,21 +50,6 @@
       "relation_type": "IsDescribedBy"
     },
     {
-      "identifier": "10.1098/rsos.240626/v1/decision1",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
-      "identifier": "10.1098/rsos.240626/v2/decision1",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
-      "identifier": "10.1098/rsos.240626/v2/response1",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
       "identifier": "https://github.com/nemarDatasets/nm001284",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
@@ -48,14 +60,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Replication Data for: Cue-based modulation of pain stimulus expectation: do ongoing oscillations reflect changes in pain perception? A Registered Report",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "35.73 GB (41 files)"
   ],
@@ -67,29 +76,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "Raw EEG recordings from 39 participants performing a cue-based pain expectation task, converted to BIDS from a Harvard Dataverse replication deposit. The study investigates whether ongoing neural oscillations reflect changes in pain perception when pain stimulus expectation is modulated by cues. The data accompany a Registered Report published in Royal Society Open Science.",
-  "methods_description": "EEG was recorded with a Biosemi system at 2048 Hz and stored in BDF format during a cue-based pain expectation task. Files were converted to BIDS without altering signal values, with only header date and patient fields anonymised.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Pain",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D010146"
-    },
-    {
-      "term": "pain expectation"
-    },
-    {
-      "term": "neural oscillations"
-    },
-    {
-      "term": "registered report"
-    },
-    {
-      "term": "cue-based modulation"
-    }
-  ],
-  "source_hash": "349a777ee9e2a5eb0b92dd2e9ad86939ce5ca80c6a7e23cab7031fe953602c99"
+  "source_hash": "f8c52cbc5a5063340e0456ce07e9602301977d804cb24289c0ceac463b394104"
 }
