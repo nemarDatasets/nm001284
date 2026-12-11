@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Replication Data for: Cue-based modulation of pain stimulus expectation: do ongoing oscillations reflect changes in pain perception? A Registered Report",
-  "description": "Raw 64-channel BioSemi EEG recorded from 39 healthy adults during sustained periodic (0.2 Hz) thermonociceptive stimulation. Each 50 s trial was preceded by a visual cue announcing low or high intensity, and participants rated expected and perceived pain intensity. The data come from a registered report testing whether ongoing brain oscillations follow cue-induced changes in pain perception.",
-  "methods_description": "Continuous BDF recordings were acquired with a BioSemi system (64 scalp electrodes in the 10-10 system plus a Status trigger channel) at 1024 Hz (2048 Hz for one participant). Participants completed five blocks of 50 s stimulation trials at low, medium or high intensity, with matched or unmatched low/high cues, followed by intensity ratings. The data are raw, with no filtering, re-referencing, resampling or epoching.",
+  "description": "Raw 64-channel scalp EEG (BioSemi, BDF) from 39 healthy adults taking part in a registered-report study of whether ongoing brain oscillations follow cue-induced changes in pain perception. Participants received 50 s trials of sustained periodic (0.2 Hz) thermonociceptive stimulation at low, medium or high intensity. Each trial was preceded by a visual cue announcing low or high intensity, and participants rated expected and perceived intensity. This copy contains only the raw EEG recordings, one continuous recording per participant, converted from the Harvard Dataverse source record.",
+  "methods_description": "Continuous 64-channel BioSemi EEG (10-10 system) plus a Status trigger channel, sampled at 1024 Hz (2048 Hz for one participant). Five blocks of 50 s sustained periodic thermonociceptive stimulation trials with matched or unmatched low/high cues, followed by intensity ratings. The recordings are raw, with no filtering, re-referencing, resampling or epoching.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,10 +29,10 @@
       "term": "expectation"
     },
     {
-      "term": "thermonociceptive stimulation"
+      "term": "neural oscillations"
     },
     {
-      "term": "neural oscillations"
+      "term": "thermonociceptive stimulation"
     },
     {
       "term": "registered report"
@@ -76,5 +76,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "f8c52cbc5a5063340e0456ce07e9602301977d804cb24289c0ceac463b394104"
+  "source_hash": "44459d86977ff9925c835d84c2c78960acfb2fa1a7acc0b5ae7bc820f70258e5"
 }
