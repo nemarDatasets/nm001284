@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Replication Data for: Cue-based modulation of pain stimulus expectation: do ongoing oscillations reflect changes in pain perception? A Registered Report",
-  "description": "Raw 64-channel scalp EEG (BioSemi, BDF) from 39 healthy adults taking part in a registered-report study of whether ongoing brain oscillations follow cue-induced changes in pain perception. Participants received 50 s trials of sustained periodic (0.2 Hz) thermonociceptive stimulation at low, medium or high intensity. Each trial was preceded by a visual cue announcing low or high intensity, and participants rated expected and perceived intensity. This copy contains only the raw EEG recordings, one continuous recording per participant, converted from the Harvard Dataverse source record.",
-  "methods_description": "Continuous 64-channel BioSemi EEG (10-10 system) plus a Status trigger channel, sampled at 1024 Hz (2048 Hz for one participant). Five blocks of 50 s sustained periodic thermonociceptive stimulation trials with matched or unmatched low/high cues, followed by intensity ratings. The recordings are raw, with no filtering, re-referencing, resampling or epoching.",
+  "description": "Raw 64-channel scalp EEG (BioSemi, BDF) from 39 healthy adults in a registered-report study of whether ongoing brain oscillations follow cue-induced changes in pain perception. Participants received 50 s trials of sustained periodic (0.2 Hz) thermonociceptive stimulation at low, medium or high intensity. Each trial was preceded by a visual cue announcing low or high intensity, and participants rated expected and perceived intensity. This copy contains only the raw EEG recordings from the Harvard Dataverse source record, converted to BIDS.",
+  "methods_description": "One continuous BioSemi 64-channel EEG recording per participant, sampled at 1024 Hz (one at 2048 Hz). Trials were 50 s of periodic thermonociceptive stimulation at low, medium or high intensity, each preceded by a low or high intensity cue and followed by intensity ratings. Trigger codes are in the Status channel. No filtering, re-referencing, resampling or epoching was applied.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -76,5 +76,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "44459d86977ff9925c835d84c2c78960acfb2fa1a7acc0b5ae7bc820f70258e5"
+  "source_hash": "71c431535060114797c80f67745876ec226da35e0216a71f1154de0d8db82acc"
 }
